@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="styles.css" rel="stylesheet">
+    <title>Sign up</title>
+</head>
+<body>
+    <div id="hero-section">
+        <div id="brand">
+            <img src="https://raw.githubusercontent.com/TheOdinProject/curriculum/5f37d43908ef92499e95a9b90fc3cc291a95014c/html_css/project-sign-up-form/odin-lined.png" id="logo" alt="Odin Project logo">
+            <span>ODIN</span>
+        </div>
+        <footer>Photo by <a href="https://unsplash.com/es/@haliewestphoto">Halie</a> on <a href="https://unsplash.com/es/fotos/planta-de-hoja-verde-en-fotografia-de-primer-plano-25xggax4bSA">Unplash</a></footer>
+    </div>
+    <div id="form-section">
+        <div id="information-container">
+            <p>This is not a real service. This is just a try of my skills in doing a sign up webpage. Besides, it's my entertainment doing this projects, so I hope you can enjoy this form too.</p>
+            <p>I love you. Enjoy it.</p>
+        </div>
+        <div id="form-container">
+            <span>Let's do this!</span>
+            <form action="example.com/path" method="POST" id="form">
+                <fieldset>
+                    <label for="firstName">FIRST NAME</label>
+                    <input type="text" id="firstName" required>
+                    <label for="lastName">LAST NAME</label>
+                    <input type="text" id="lastName" required>
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" required>
+                    <label for="phone">PHONE NUMBER</label>
+                    <input type="number" maxlength="999999999" id="number" required>
+                    <label for="password">PASSWORD</label>
+                    <input type="password" id="password" required>
+                    <label for="confirmPassword">PASSWORD</label>
+                    <input type="password" id="confirmPassword" required>
+                </fieldset>
+            </form>
+        </div>
+        <div id="submit-container">
+            <button type="submit" form="form">Create Account</button>
+            <p>Already have an account? <a>Log in</a></p>
+        </div>
+    </div>
+</body>
+</html>
