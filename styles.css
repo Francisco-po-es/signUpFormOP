@@ -1,3 +1,12 @@
+:root {
+    --light-primary: white;
+    --light-secondary: rgb(243, 242, 242);
+    --dark-primary: black;
+    --green-primary: rgb(46, 111, 40);
+    --green-secondary: rgb(65, 189, 54);
+    --green-tertiary: rgb(65, 171, 55);
+    --padding-container: 40px 32px;
+}
 
 @font-face {
     font-family: odinFont;
@@ -28,7 +37,7 @@ body {
     min-height: 150vh;
     background: url('https://images.unsplash.com/photo-1585202900225-6d3ac20a6962?q=500&w=750&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
     background-size: cover;
-    width: 75%;
+    width: calc(8rem + 75%);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -57,4 +66,79 @@ footer {
 
 footer a:link, footer a:visited {
     color: white;
+}
+
+/* Form section */
+
+#form-section {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+#information-container {
+    height: 33%;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--light-primary);
+    background-color: var(--green-primary);
+    padding: var(--padding-container);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 1.25rem;
+}
+
+#information-container:first-child {
+    padding-right: 8rem;
+    line-height: 1.6rem;
+}
+
+#form-container {
+    height:34%;
+    background-color: var(--light-secondary);
+    padding: var(--padding-container);
+}
+
+#submit-container {
+    height: 33.1%;
+    padding: var(--padding-container);
+    background-color: var(--green-primary);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+button {
+    width: 12rem;
+    padding: 1rem;
+    color: var(--dark-primary);
+    font-size: 1rem;
+    font-weight: bold;
+    border: var(--green-secondary) 2px solid;
+    background: none;
+    border-radius: 9px;
+    transition-duration: 0.4s;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: var(--green-secondary);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
+}
+
+button:active {
+    cursor: pointer;
+    background-color: var(--green-secondary);
+    box-shadow: none;
+    transition-duration: 0s;
+    transform: translateY(1px);
+}
+
+#submit-container {
+    font-weight: bold;
+}
+
+#submit-container a:link, #submit-container a:visited{
+    color: var(--green-secondary);
 }
