@@ -101,7 +101,61 @@ footer a:link, footer a:visited {
 #form-container {
     height:34%;
     background-color: var(--light-secondary);
+    gap: 1rem;
     padding: var(--padding-container);
+    display: flex;
+    flex-direction: column;
+}
+
+#form-container span {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+#user-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#user-container input {
+    width: 250px;
+    height: 25px;
+    font-size: 1rem;
+    padding: 1rem 0.5rem;
+    border: 1px solid black;
+    outline: none;
+}
+
+label {
+    font-size: 0.8rem;
+    font-weight: bolder;
+    letter-spacing: 0.125rem;
+    color: rgb(78, 75, 75);
+}
+
+#user-container input:user-valid {
+    border-color: green;
+}
+
+#user-container input:user-invalid {
+    border-color: red;
+}
+
+#user-container input:focus {
+    border: none;
+    outline: 2px solid #7070d3;
+}
+
+.user {
+    display: flex;
+    flex-direction: row;
+    gap: 8rem;
+}
+
+.separate-block {
+    display: flex;
+    flex-direction: column;
 }
 
 /* Submit container */
