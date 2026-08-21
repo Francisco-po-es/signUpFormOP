@@ -143,8 +143,9 @@ label {
 }
 
 #user-container input:focus {
-    border: none;
-    outline: 2px solid #7070d3;
+    border: 1px solid #3b82f6;
+    box-shadow: 0 0 4px rgba(59, 130, 246, 0.4);
+    outline: none;
 }
 
 .user {
