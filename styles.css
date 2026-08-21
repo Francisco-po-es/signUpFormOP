@@ -76,6 +76,8 @@ footer a:link, footer a:visited {
     flex-direction: column;
 }
 
+/* Info container */
+
 #information-container {
     height: 33%;
     font-size: 1.3rem;
@@ -94,11 +96,15 @@ footer a:link, footer a:visited {
     line-height: 1.6rem;
 }
 
+/* Form container */
+
 #form-container {
     height:34%;
     background-color: var(--light-secondary);
     padding: var(--padding-container);
 }
+
+/* Submit container */
 
 #submit-container {
     height: 33.1%;
